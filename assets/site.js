@@ -23,6 +23,47 @@
       if (n) { e.preventDefault(); mostrar(n, true); }
     });
   });
+  // pedido de teste: envia sem sair da página e sempre mostra o que aconteceu
+  var form = document.querySelector(".formulario");
+  if (form && window.fetch && window.FormData) {
+    var aviso = form.querySelector(".aviso-envio");
+    var botao = form.querySelector('[type="submit"]');
+    var email = form.action.split("/").pop();
+    function falhou(motivo) {
+      botao.disabled = false;
+      aviso.textContent = "Não foi possível enviar agora." + (motivo ? " (" + motivo + ")" : "");
+      var corpo = ["nome", "empresa", "email", "whatsapp", "pessoas"].map(function (n) {
+        return n + ": " + form.elements[n].value;
+      }).join("\n");
+      var link = document.createElement("a");
+      link.href = "mailto:" + email + "?subject=" + encodeURIComponent("Pedido de teste do OpusCom") + "&body=" + encodeURIComponent(corpo);
+      link.textContent = "Enviar o pedido pelo seu e-mail para " + email;
+      aviso.appendChild(link);
+    }
+    form.noValidate = true;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var errado = form.querySelector(":invalid");
+      if (errado) {
+        aviso.textContent = "Preencha o campo \"" + form.querySelector('label[for="' + errado.id + '"]').textContent + "\".";
+        errado.focus();
+        return;
+      }
+      var dados = {};
+      new FormData(form).forEach(function (v, k) { if (k !== "_next") dados[k] = v; });
+      botao.disabled = true;
+      aviso.textContent = "Enviando...";
+      var limite = new Promise(function (_, nao) { setTimeout(function () { nao(new Error("sem resposta")); }, 20000); });
+      Promise.race([fetch("https://formsubmit.co/ajax/" + email, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify(dados)
+      }), limite]).then(function (r) { return r.json(); }).then(function (j) {
+        if (String(j.success) === "true") window.location.href = form.elements._next.value;
+        else falhou(j.message);
+      }).catch(function () { falhou(); });
+    });
+  }
   // quem pede menos movimento: o desenho da abertura fica parado
   if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     var svg = document.querySelector(".planta");
