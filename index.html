@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpusCom: chat, chamadas e reuniões da empresa, sem internet</title>
+<meta name="description" content="Comunicação corporativa que roda no servidor da sua empresa: chat, grupos, chamadas de voz e vídeo, reuniões com pauta e ata e mural de avisos. Funciona sem internet. Licença vitalícia.">
+<link rel="canonical" href="https://williandlima.github.io/opuscom-site/">
+<meta name="theme-color" content="#0c120f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="OpusCom: a comunicação da empresa, dentro da sua rede">
+<meta property="og:description" content="Chat, chamadas, reuniões com pauta e ata e mural de avisos no servidor da empresa. Funciona sem internet.">
+<meta property="og:url" content="https://williandlima.github.io/opuscom-site/">
+<meta property="og:image" content="https://williandlima.github.io/opuscom-site/assets/img/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/opuscom.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/opuscom-192.png">
+<link rel="preload" href="assets/fontes/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=202612242043">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OpusCom", "applicationCategory": "BusinessApplication", "operatingSystem": "Windows", "description": "Comunicação corporativa no servidor da empresa: chat, chamadas, reuniões com pauta e ata e mural de avisos, sem internet.", "image": "https://williandlima.github.io/opuscom-site/assets/img/compartilhar.png", "offers": [{"@type": "Offer", "name": "OpusCom Essencial (até 50 usuários)", "price": "600", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://williandlima.github.io/opuscom-site/#precos"}, {"@type": "Offer", "name": "OpusCom Profissional (até 150 usuários)", "price": "1200", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://williandlima.github.io/opuscom-site/#precos"}, {"@type": "Offer", "name": "OpusCom Empresarial (até 500 usuários)", "price": "3000", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://williandlima.github.io/opuscom-site/#precos"}, {"@type": "Offer", "name": "OpusCom Corporativo (até 650 usuários)", "price": "5000", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://williandlima.github.io/opuscom-site/#precos"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Precisa de internet para funcionar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O OpusCom roda no servidor da sua empresa e os computadores se falam pela rede interna. A internet pode cair e o chat, as chamadas e o mural continuam funcionando."}}, {"@type": "Question", "name": "O que preciso para instalar?", "acceptedAnswer": {"@type": "Answer", "text": "Um computador com Windows 10 ou 11 (ou Windows Server) ligado na rede da empresa, que fica ligado durante o expediente. Para até 250 pessoas, um computador comum com 8 GB de memória dá conta. Os outros computadores só precisam do Edge ou do Chrome."}}, {"@type": "Question", "name": "Quantas pessoas o sistema aguenta?", "acceptedAnswer": {"@type": "Answer", "text": "O OpusCom foi testado com 1.500 pessoas conectadas ao mesmo tempo, trocando 140 mil mensagens sem erro. Chamadas em grupo funcionam melhor com até 8 pessoas falando."}}, {"@type": "Question", "name": "Como funciona o teste grátis?", "acceptedAnswer": {"@type": "Answer", "text": "Você instala e usa o OpusCom completo por 3 dias, sem cartão. Depois disso ele para de funcionar até a licença ser ativada. Os dados do teste continuam guardados no servidor."}}, {"@type": "Question", "name": "O que é a licença vitalícia?", "acceptedAnswer": {"@type": "Answer", "text": "Você paga uma vez e usa para sempre no servidor da empresa, com o número de pessoas do plano escolhido. Não há mensalidade nem cobrança por usuário. As atualizações do primeiro ano estão incluídas."}}, {"@type": "Question", "name": "Posso trocar de plano depois?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Se a empresa crescer, você paga só a diferença para o plano maior."}}, {"@type": "Question", "name": "Funciona no celular?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, pelo navegador do celular conectado ao Wi-Fi da empresa. Não há aplicativo para instalar."}}, {"@type": "Question", "name": "Quais as formas de pagamento?", "acceptedAnswer": {"@type": "Answer", "text": "Cartão de crédito em até 12x, Pix ou boleto, pela Kiwify, uma plataforma de pagamentos segura. A nota e o recibo chegam no e-mail da compra."}}, {"@type": "Question", "name": "E se não servir para a minha empresa?", "acceptedAnswer": {"@type": "Answer", "text": "Você tem 7 dias de garantia a partir da compra. Basta pedir o reembolso pela própria Kiwify ou pelo nosso e-mail."}}, {"@type": "Question", "name": "Minhas conversas ficam com vocês?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Tudo fica no servidor da sua empresa. Nós não temos acesso às mensagens, aos arquivos nem à lista de pessoas."}}]}]</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <div class="miolo">
+    <a class="marca" href="#" aria-label="OpusCom, início"><img src="assets/img/opuscom.svg" alt="" width="34" height="34"><b>Opus<span>Com</span></b></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#produto">Recursos</a>
+      <a href="#seguranca">Segurança</a>
+      <a href="#precos">Preços</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="botao botao-cheio" href="#teste">Testar 3 dias grátis</a>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="abertura" aria-labelledby="titulo">
+  <div class="miolo">
+    <div>
+      <span class="selo"><i aria-hidden="true"></i>Funciona sem internet</span>
+      <h1 id="titulo">A comunicação da sua empresa, sem sair da sua rede.</h1>
+      <p class="intro">Chat, grupos, chamadas de voz e vídeo, reuniões com pauta e ata e mural de avisos. O OpusCom é instalado no servidor da empresa: as conversas ficam com vocês, e não com uma empresa de fora.</p>
+      <div class="acoes">
+        <a class="botao botao-cheio" href="#teste">Testar 3 dias grátis</a>
+        <a class="botao botao-linha" href="#precos">Ver os preços</a>
+      </div>
+      <p class="nota">Licença vitalícia, paga uma vez. Sem mensalidade por usuário.</p>
+    </div>
+
+    <figure>
+      <svg class="planta" viewBox="24 24 600 476" role="img" aria-labelledby="planta-t planta-d">
+        <title id="planta-t">Planta de uma empresa com o OpusCom</title>
+        <desc id="planta-d">O servidor fica no centro da empresa e liga os computadores da produção, do escritório, do almoxarifado e da expedição. O cabo para a internet está cortado: nenhuma conversa sai da empresa.</desc>
+        <defs>
+          <path id="c1" d="M250 255 H110 V131"/>
+          <path id="c2" d="M250 255 V175 H189"/>
+          <path id="c3" d="M250 255 V215 H360 V111"/>
+          <path id="c4" d="M250 255 H425 V166"/>
+          <path id="c5" d="M250 255 V330 H110 V359"/>
+          <path id="c6" d="M250 255 V385 H366"/>
+          <path id="c7" d="M250 255 H300 V425 H416"/>
+        </defs>
+        <rect class="piso" x="40" y="40" width="440" height="440" rx="6"/>
+        <path class="parede" d="M40 40 H480 V230 M480 280 V480 H230 M180 480 H40 V40"/>
+        <path class="divisa" d="M250 40 V180 M250 330 V480 M40 250 H170 M330 250 H480"/>
+        <text class="sala" x="56" y="66">Produção</text>
+        <text class="sala" x="266" y="66">Escritório</text>
+        <text class="sala" x="56" y="276">Almoxarifado</text>
+        <text class="sala" x="346" y="276">Expedição</text>
+        <g>
+          <use href="#c1" class="cabo"/><use href="#c2" class="cabo"/><use href="#c3" class="cabo"/><use href="#c4" class="cabo"/>
+          <use href="#c5" class="cabo"/><use href="#c6" class="cabo"/><use href="#c7" class="cabo"/>
+        </g>
+        <g class="pc" transform="translate(110 120)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(175 175)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(360 100)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(425 155)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(110 370)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(380 385)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pc" transform="translate(430 425)"><rect x="-14" y="-11" width="28" height="19" rx="3"/><path d="M-6 13h12M0 8v5"/></g>
+        <g class="pacotes">
+          <circle class="pacote" r="4"><animateMotion dur="2.6s" repeatCount="indefinite" begin="0s"><mpath href="#c1"/></animateMotion></circle>
+          <circle class="pacote" r="4"><animateMotion dur="2.2s" repeatCount="indefinite" begin="-0.7s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#c4"/></animateMotion></circle>
+          <circle class="pacote" r="4"><animateMotion dur="3s" repeatCount="indefinite" begin="-1.2s"><mpath href="#c6"/></animateMotion></circle>
+          <circle class="pacote" r="4"><animateMotion dur="2.8s" repeatCount="indefinite" begin="-0.3s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#c5"/></animateMotion></circle>
+          <circle class="pacote" r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.8s"><mpath href="#c3"/></animateMotion></circle>
+          <circle class="pacote" r="4"><animateMotion dur="3.2s" repeatCount="indefinite" begin="-2.2s" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#c7"/></animateMotion></circle>
+        </g>
+        <circle class="anel" cx="250" cy="255" r="26"><animate attributeName="r" values="22;44" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="2.4s" repeatCount="indefinite"/></circle>
+        <g class="servidor" transform="translate(250 255)">
+          <rect x="-20" y="-22" width="40" height="44" rx="6"/>
+          <line x1="-11" y1="-9" x2="11" y2="-9"/><line x1="-11" y1="0" x2="11" y2="0"/><line x1="-11" y1="9" x2="4" y2="9"/>
+        </g>
+        <text class="sala" x="228" y="304">Servidor</text>
+        <path class="cabo" d="M480 255 H515"/>
+        <path class="corte" d="M521 245 l14 20 M535 245 l-14 20"/>
+        <path class="nuvem" d="M560 236 a18 18 0 0 1 34 -6 a14 14 0 0 1 22 14 a12 12 0 0 1 -6 23 h-48 a15 15 0 0 1 -2 -31 z"/>
+        <text class="fora" x="566" y="292">Internet</text>
+        <text class="aviso" x="500" y="330">Nada sai daqui</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section class="ficha" aria-label="Números medidos no sistema">
+  <div class="miolo">
+    <dl>
+      <div><dt>Testado com</dt><dd>1.500 pessoas conectadas</dd></div>
+      <div><dt>Mensagem entregue em</dt><dd>0,03 segundo</dd></div>
+      <div><dt>Cópia de segurança</dt><dd>A cada hora</dd></div>
+      <div><dt>Dados enviados para fora</dt><dd>Nenhum</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="secao" id="produto" aria-labelledby="produto-t">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2 id="produto-t">Tudo o que a equipe usa no dia a dia, num lugar só.</h2>
+      <p>Abre no Edge ou no Chrome, com ícone próprio na área de trabalho. Ninguém precisa instalar nada nos computadores.</p>
+    </div>
+    <div class="abas" role="tablist" aria-label="Recursos do OpusCom">
+      <button role="tab" id="aba-conversas" aria-controls="painel-conversas" aria-selected="true">Conversas</button>
+      <button role="tab" id="aba-reunioes" aria-controls="painel-reunioes" aria-selected="false" tabindex="-1">Reuniões</button>
+      <button role="tab" id="aba-chamadas" aria-controls="painel-chamadas" aria-selected="false" tabindex="-1">Chamadas</button>
+      <button role="tab" id="aba-mural" aria-controls="painel-mural" aria-selected="false" tabindex="-1">Mural de avisos</button>
+      <button role="tab" id="aba-celular" aria-controls="painel-celular" aria-selected="false" tabindex="-1">No celular</button>
+    </div>
+    <div class="passeio">
+      <div class="janela">
+        <div class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>https://servidor-da-empresa/opuscom</span></div>
+        <div class="painel" id="painel-conversas" role="tabpanel" aria-labelledby="aba-conversas">
+          <img src="assets/telas/conversas.webp" width="1600" height="950" alt="Tela de conversas do OpusCom, com a lista de conversas e mensagens entre colegas">
+        </div>
+        <div class="painel" id="painel-reunioes" role="tabpanel" aria-labelledby="aba-reunioes" hidden>
+          <img src="assets/telas/reunioes.webp" width="1600" height="900" alt="Reunião em andamento com o painel de pauta e ata, tarefas e responsáveis" loading="lazy">
+        </div>
+        <div class="painel" id="painel-chamadas" role="tabpanel" aria-labelledby="aba-chamadas" hidden>
+          <img src="assets/telas/chamadas.webp" width="1600" height="900" alt="Chamada de voz chegando, com os botões de atender e recusar" loading="lazy">
+        </div>
+        <div class="painel" id="painel-mural" role="tabpanel" aria-labelledby="aba-mural" hidden>
+          <img src="assets/telas/mural.webp" width="1600" height="950" alt="Mural de avisos com um aviso fixado de prioridade alta e o botão de confirmar leitura" loading="lazy">
+        </div>
+        <div class="painel painel-celular" id="painel-celular" role="tabpanel" aria-labelledby="aba-celular" hidden>
+          <img src="assets/telas/celular.webp" width="780" height="1600" alt="OpusCom aberto no celular, numa conversa" loading="lazy">
+        </div>
+      </div>
+      <div class="legenda" aria-live="polite">
+        <div data-legenda="conversas">
+          <h3>Conversas e grupos</h3>
+          <p>Mensagens em tempo real entre pessoas e setores, com o histórico guardado no servidor da empresa.</p>
+          <ul><li>Grupos por setor ou projeto, com @menções</li><li>Arquivos, fotos e áudios com velocidade 1,5x e 2x</li><li>Enquetes, mensagens fixadas e respostas</li><li>Busca por pessoa, setor ou mensagem</li></ul>
+        </div>
+        <div data-legenda="reunioes" hidden>
+          <h3>Reuniões com pauta e ata</h3>
+          <p>Quem organiza agenda a reunião com a pauta. Na hora, o OpusCom chama o grupo e a ata é escrita durante a conversa.</p>
+          <ul><li>Pauta com tópicos marcados ao vivo</li><li>Decisões com responsável e prazo</li><li>Resumo da reunião enviado ao grupo</li><li>Reuniões que se repetem toda semana ou mês</li></ul>
+        </div>
+        <div data-legenda="chamadas" hidden>
+          <h3>Chamadas de voz e vídeo</h3>
+          <p>Ligação direta entre computadores da rede, sem ramal e sem conta de telefone.</p>
+          <ul><li>Voz e vídeo, de um para um ou em grupo</li><li>Compartilhamento de tela</li><li>Toque configurável e aviso de chamada perdida</li><li>Toca mesmo com o computador bloqueado</li></ul>
+        </div>
+        <div data-legenda="mural" hidden>
+          <h3>Mural de avisos</h3>
+          <p>Comunicados para a empresa toda ou só para alguns setores, com confirmação de leitura.</p>
+          <ul><li>Prioridade normal, alta ou urgente</li><li>Avisos fixados no topo</li><li>Você vê quem já leu</li><li>Telefones de emergência na tela de início</li></ul>
+        </div>
+        <div data-legenda="celular" hidden>
+          <h3>No celular, pelo Wi-Fi da empresa</h3>
+          <p>O mesmo sistema abre no navegador do celular conectado à rede da empresa. Nenhum aplicativo para instalar.</p>
+          <ul><li>Conversas, grupos e mural</li><li>Alertas de mensagem nova</li><li>Tela adaptada para o dedo</li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao claro" aria-labelledby="setores-t">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2 id="setores-t">Feito para quem não pode depender da internet.</h2>
+      <p>Quando a internet cai, o WhatsApp e as ferramentas na nuvem param junto. O OpusCom continua funcionando, porque tudo acontece dentro da rede da empresa.</p>
+    </div>
+    <div class="setores">
+      <div class="setor"><h3>Indústria</h3><p>Produção, manutenção e expedição falando entre si, inclusive em fábricas com a internet restrita.</p></div>
+      <div class="setor"><h3>Saúde</h3><p>Recepção, enfermagem e consultórios trocando mensagens sem que dados de pacientes saiam do prédio.</p></div>
+      <div class="setor"><h3>Órgãos públicos</h3><p>Conversas e documentos no servidor do próprio órgão, sem contratar serviço de nuvem.</p></div>
+      <div class="setor"><h3>Escritórios</h3><p>Contabilidade, advocacia e engenharia com sigilo de cliente e um mural para a equipe toda.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="instalar" aria-labelledby="instalar-t">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2 id="instalar-t">Pronto para usar na mesma tarde.</h2>
+      <p>O instalador já traz tudo o que o sistema precisa. Não é preciso instalar Python, banco de dados nem servidor web.</p>
+    </div>
+    <ol class="passos">
+      <li><h3>Instale no servidor</h3><p>Um computador com Windows da empresa recebe o OpusCom. Ele liga sozinho com o Windows e faz cópia de segurança a cada hora.</p></li>
+      <li><h3>Cadastre a equipe</h3><p>Crie as contas uma a uma ou importe uma planilha com todos os nomes. Cada pessoa troca a senha no primeiro acesso.</p></li>
+      <li><h3>Todos entram pelo navegador</h3><p>Cada computador abre o endereço do servidor no Edge ou no Chrome e cria o atalho com o ícone do OpusCom.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="secao" id="seguranca" aria-labelledby="seguranca-t" style="padding-top:0">
+  <div class="miolo seguranca">
+    <div class="cabeca">
+      <h2 id="seguranca-t">As conversas da empresa ficam na empresa.</h2>
+      <p>Nada passa por servidores de terceiros. O OpusCom não envia mensagens, arquivos ou dados de uso para fora da sua rede.</p>
+    </div>
+    <ul class="garantias">
+      <li><b>Conexão protegida</b><span>HTTPS com certificado próprio da empresa, gerado na instalação.</span></li>
+      <li><b>Senhas</b><span>Guardadas com bcrypt. Depois de 5 tentativas erradas, o acesso fica bloqueado por 10 minutos.</span></li>
+      <li><b>Quem vê o quê</b><span>Cada conversa só aparece para quem participa dela.</span></li>
+      <li><b>Cópias de segurança</b><span>A cada hora, com o banco conferido, e uma cópia extra em outro disco ou na rede.</span></li>
+      <li><b>Administração</b><span>Usuários, setores, grupos e histórico gerenciados por quem a empresa escolher.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="secao claro" id="precos" aria-labelledby="precos-t">
+  <div class="miolo">
+    <div class="cabeca">
+      <h2 id="precos-t">Pague uma vez. Use para sempre.</h2>
+      <p>Licença vitalícia para um servidor, escolhida pelo número de pessoas da empresa. Em até 12x no cartão, ou no Pix.</p>
+    </div>
+    <div class="planos">
+      <article class="plano">
+        <div class="plano-topo"><h3>Essencial</h3></div>
+        <p class="gente">até 50 usuários</p>
+        <p class="preco"><small>R$</small>600</p>
+        <p class="parcela">ou 12x de R$ 50,00</p>
+        <p class="para">Escritórios, clínicas e lojas com uma equipe pequena.</p>
+        <a class="botao botao-linha" href="#teste">Quero este plano</a>
+      </article>
+      <article class="plano destaque">
+        <div class="plano-topo"><h3>Profissional</h3><span class="marcador">Mais escolhido</span></div>
+        <p class="gente">até 150 usuários</p>
+        <p class="preco"><small>R$</small>1.200</p>
+        <p class="parcela">ou 12x de R$ 100,00</p>
+        <p class="para">Empresas com vários setores e turnos.</p>
+        <a class="botao botao-cheio" href="#teste">Quero este plano</a>
+      </article>
+      <article class="plano">
+        <div class="plano-topo"><h3>Empresarial</h3></div>
+        <p class="gente">até 500 usuários</p>
+        <p class="preco"><small>R$</small>3.000</p>
+        <p class="parcela">ou 12x de R$ 250,00</p>
+        <p class="para">Indústrias e redes com muitas áreas.</p>
+        <a class="botao botao-linha" href="#teste">Quero este plano</a>
+      </article>
+      <article class="plano">
+        <div class="plano-topo"><h3>Corporativo</h3></div>
+        <p class="gente">até 650 usuários</p>
+        <p class="preco"><small>R$</small>5.000</p>
+        <p class="parcela">ou 12x de R$ 416,67</p>
+        <p class="para">Grandes operações, hospitais e órgãos públicos.</p>
+        <a class="botao botao-linha" href="#teste">Quero este plano</a>
+      </article>
+    </div>
+    <div class="inclui">
+      <div><b>Todos os recursos</b>Chat, chamadas, reuniões e mural em qualquer plano.</div>
+      <div><b>Instalação guiada</b>Instalador para Windows e guias em PDF para a TI.</div>
+      <div><b>Atualizações</b>As versões do primeiro ano estão incluídas.</div>
+      <div><b>Garantia de 7 dias</b>Não serviu? O valor volta pela plataforma de pagamento.</div>
+    </div>
+  </div>
+</section>
+
+<section class="secao" id="teste" aria-labelledby="teste-t">
+  <div class="miolo teste">
+    <div>
+      <div class="cabeca" style="margin-bottom:0">
+        <h2 id="teste-t">Peça o seu teste de 3 dias.</h2>
+        <p>O teste está sendo liberado por ordem de chegada. Deixe seus dados e enviamos o instalador por e-mail.</p>
+      </div>
+      <ol class="passos-teste">
+        <li>Preencha os dados ao lado.</li>
+        <li>Receba o instalador e o guia de instalação no seu e-mail.</li>
+        <li>Instale no computador que será o servidor e convide a equipe.</li>
+      </ol>
+    </div>
+    <form class="formulario" action="https://formsubmit.co/opuscom@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="OpusCom: novo pedido de teste">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://williandlima.github.io/opuscom-site/obrigado.html">
+      <input type="text" name="_honey" class="so-leitor" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="campo"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" required autocomplete="name"></div>
+      <div class="campo"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" required autocomplete="organization"></div>
+      <div class="duas">
+        <div class="campo"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+        <div class="campo"><label for="f-zap">WhatsApp</label><input id="f-zap" name="whatsapp" type="tel" autocomplete="tel" placeholder="(11) 90000-0000"></div>
+      </div>
+      <div class="campo"><label for="f-gente">Quantas pessoas vão usar?</label>
+        <select id="f-gente" name="pessoas" required>
+          <option value="">Escolha</option><option>Até 50</option><option>De 51 a 150</option><option>De 151 a 500</option><option>De 501 a 650</option><option>Mais de 650</option>
+        </select>
+      </div>
+      <button class="botao botao-cheio" type="submit">Pedir o teste grátis</button>
+      <p class="mini">Usamos seus dados só para falar sobre o OpusCom. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+    </form>
+  </div>
+</section>
+
+<section class="secao claro" id="duvidas" aria-labelledby="duvidas-t">
+  <div class="miolo">
+    <div class="cabeca"><h2 id="duvidas-t">Dúvidas frequentes</h2></div>
+    <div class="duvidas">
+      <details><summary>Precisa de internet para funcionar?</summary><p>Não. O OpusCom roda no servidor da sua empresa e os computadores se falam pela rede interna. A internet pode cair e o chat, as chamadas e o mural continuam funcionando.</p></details>
+      <details><summary>O que preciso para instalar?</summary><p>Um computador com Windows 10 ou 11 (ou Windows Server) ligado na rede da empresa, que fica ligado durante o expediente. Para até 250 pessoas, um computador comum com 8 GB de memória dá conta. Os outros computadores só precisam do Edge ou do Chrome.</p></details>
+      <details><summary>Quantas pessoas o sistema aguenta?</summary><p>O OpusCom foi testado com 1.500 pessoas conectadas ao mesmo tempo, trocando 140 mil mensagens sem erro. Chamadas em grupo funcionam melhor com até 8 pessoas falando.</p></details>
+      <details><summary>Como funciona o teste grátis?</summary><p>Você instala e usa o OpusCom completo por 3 dias, sem cartão. Depois disso ele para de funcionar até a licença ser ativada. Os dados do teste continuam guardados no servidor.</p></details>
+      <details><summary>O que é a licença vitalícia?</summary><p>Você paga uma vez e usa para sempre no servidor da empresa, com o número de pessoas do plano escolhido. Não há mensalidade nem cobrança por usuário. As atualizações do primeiro ano estão incluídas.</p></details>
+      <details><summary>Posso trocar de plano depois?</summary><p>Sim. Se a empresa crescer, você paga só a diferença para o plano maior.</p></details>
+      <details><summary>Funciona no celular?</summary><p>Sim, pelo navegador do celular conectado ao Wi-Fi da empresa. Não há aplicativo para instalar.</p></details>
+      <details><summary>Quais as formas de pagamento?</summary><p>Cartão de crédito em até 12x, Pix ou boleto, pela Kiwify, uma plataforma de pagamentos segura. A nota e o recibo chegam no e-mail da compra.</p></details>
+      <details><summary>E se não servir para a minha empresa?</summary><p>Você tem 7 dias de garantia a partir da compra. Basta pedir o reembolso pela própria Kiwify ou pelo nosso e-mail.</p></details>
+      <details><summary>Minhas conversas ficam com vocês?</summary><p>Não. Tudo fica no servidor da sua empresa. Nós não temos acesso às mensagens, aos arquivos nem à lista de pessoas.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="secao chamada-final" aria-label="Começar">
+  <div class="miolo">
+    <h2>Comece com 3 dias grátis.</h2>
+    <div class="acoes" style="margin-top:0">
+      <a class="botao botao-cheio" href="#teste">Testar 3 dias grátis</a>
+      <a class="botao botao-linha" href="mailto:opuscom@gmail.com">Falar com a gente</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="miolo">
+    <a class="marca" href="#"><img src="assets/img/opuscom.svg" alt="" width="34" height="34"><b>Opus<span>Com</span></b></a>
+    <nav aria-label="Rodapé">
+      <a href="termos.html">Termos de uso</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="mailto:opuscom@gmail.com">opuscom@gmail.com</a>
+    </nav>
+    <p>© 2026 OpusCom. Comunicação corporativa segura, dentro da sua rede.</p>
+  </div>
+</footer>
+
+<script src="assets/site.js?v=202612242043" defer></script>
+</body>
+</html>

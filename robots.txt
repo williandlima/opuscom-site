@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /teste-compra.html
+Sitemap: https://williandlima.github.io/opuscom-site/sitemap.xml
