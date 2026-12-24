@@ -142,6 +142,8 @@ p { margin: 0; }
 .passos p { color: #b5c7bc; }
 
 /* segurança */
+.blindada { background: var(--mata); border-bottom: 1px solid var(--linha); }
+.blindada h2 { font-size: clamp(2rem, 3.6vw, 3rem); }
 .seguranca { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 4rem; align-items: start; }
 .garantias { list-style: none; margin: 0; padding: 0; }
 .garantias li { display: grid; grid-template-columns: 12rem 1fr; gap: 1.5rem; padding: 1.15rem 0; border-bottom: 1px solid var(--linha); }
