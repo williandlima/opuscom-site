@@ -49,6 +49,20 @@
         errado.focus();
         return;
       }
+      var zap = form.getAttribute("data-zap");
+      if (zap) {
+        var rotulos = { nome: "Nome", empresa: "Empresa", email: "E-mail", whatsapp: "WhatsApp", pessoas: "Pessoas" };
+        var texto = "Quero testar o OpusCom.\n" + Object.keys(rotulos).filter(function (n) { return form.elements[n].value; })
+          .map(function (n) { return rotulos[n] + ": " + form.elements[n].value; }).join("\n");
+        var endereco = "https://wa.me/" + zap + "?text=" + encodeURIComponent(texto);
+        aviso.textContent = "Abrindo o WhatsApp. Lá, toque em enviar.";
+        var link = document.createElement("a");
+        link.href = endereco;
+        link.textContent = "O WhatsApp não abriu? Toque aqui.";
+        aviso.appendChild(link);
+        window.location.href = endereco;
+        return;
+      }
       var dados = {};
       new FormData(form).forEach(function (v, k) { if (k !== "_next") dados[k] = v; });
       botao.disabled = true;
