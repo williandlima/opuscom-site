@@ -49,8 +49,9 @@
         errado.focus();
         return;
       }
+      var envio = form.getAttribute("data-envio");  // script próprio (email/envio_opuscom.gs)
       var zap = form.getAttribute("data-zap");
-      if (zap) {
+      if (zap && !envio) {
         var rotulos = { nome: "Nome", empresa: "Empresa", email: "E-mail", whatsapp: "WhatsApp", pessoas: "Pessoas" };
         var texto = "Quero testar o OpusCom.\n" + Object.keys(rotulos).filter(function (n) { return form.elements[n].value; })
           .map(function (n) { return rotulos[n] + ": " + form.elements[n].value; }).join("\n");
@@ -68,11 +69,14 @@
       botao.disabled = true;
       aviso.textContent = "Enviando...";
       var limite = new Promise(function (_, nao) { setTimeout(function () { nao(new Error("sem resposta")); }, 20000); });
-      Promise.race([fetch("https://formsubmit.co/ajax/" + email, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify(dados)
-      }), limite]).then(function (r) { return r.json(); }).then(function (j) {
+      var pedido = envio
+        ? fetch(envio, { method: "POST", body: new URLSearchParams(dados) })  // sem cabeçalhos: o Apps Script não aceita pré-consulta
+        : fetch("https://formsubmit.co/ajax/" + email, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(dados)
+        });
+      Promise.race([pedido, limite]).then(function (r) { return r.json(); }).then(function (j) {
         if (String(j.success) === "true") window.location.href = form.elements._next.value;
         else falhou(j.message);
       }).catch(function () { falhou(); });
